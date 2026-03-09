@@ -1,0 +1,19 @@
+# API key (não versionar)
+api.key
+sendgrid.key
+
+# Env e secrets
+.env
+.env.local
+*.pem
+docker-senha-prd.md
+
+# Node
+node_modules/
+
+# Logs e OS
+*.log
+.DS_Store
+
+
+/data_old_messager

@@ -1,0 +1,10 @@
+{
+  "name": "belial-dispatch",
+  "version": "1.0.0",
+  "main": "index.js",
+  "description": "Lambda consumidora SQS: template merge, provider (SendGrid etc), grava dispatches",
+  "dependencies": {
+    "@sendgrid/mail": "^8.1.4",
+    "mongodb": "^6.12.0"
+  }
+}

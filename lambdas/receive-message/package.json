@@ -1,0 +1,11 @@
+{
+  "name": "belial-receive-message",
+  "version": "1.0.0",
+  "main": "index.js",
+  "description": "Lambda que recebe o request, valida, persiste em messages e enfileira na SQS",
+  "dependencies": {
+    "@aws-sdk/client-sqs": "^3.700.0",
+    "mongodb": "^6.12.0",
+    "uuid": "^10.0.0"
+  }
+}
